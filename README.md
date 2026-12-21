@@ -73,7 +73,7 @@ Google's data is not redistributed in this repo; download it from the source abo
 
 ## About
 
-Nicole Fung, PhD, CIPP/US, AIGP. Federal policy writer and editor with a background in emergency management, working toward privacy, AI governance, and Trust & Safety policy. I use data to test policy claims and turn findings into clear recommendations. [LinkedIn](https://www.linkedin.com/in/yourname)
+Nicole Fung, PhD, CIPP/US, AIGP. Federal policy writer and editor with a background in emergency management, working toward privacy, AI governance, and Trust & Safety policy. I use data to test policy claims and turn findings into clear recommendations. [LinkedIn](https://www.linkedin.com/in/nicole-fung-phd)
 
 ---
 
