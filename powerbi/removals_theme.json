@@ -1,0 +1,13 @@
+{
+  "name": "Government Removals Story",
+  "dataColors": ["#2E6DA4", "#E08A2E", "#4A4A4A", "#8C8C8C", "#D1D1D1"],
+  "background": "#FFFFFF",
+  "foreground": "#252423",
+  "tableAccent": "#2E6DA4",
+  "textClasses": {
+    "callout": { "fontSize": 44, "fontFace": "Segoe UI Semibold", "color": "#252423" },
+    "title":   { "fontSize": 18, "fontFace": "Segoe UI Semibold", "color": "#252423" },
+    "header":  { "fontSize": 16, "fontFace": "Segoe UI Semibold", "color": "#252423" },
+    "label":   { "fontSize": 14, "fontFace": "Segoe UI", "color": "#4A4A4A" }
+  }
+}
