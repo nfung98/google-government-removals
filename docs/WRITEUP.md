@@ -72,7 +72,7 @@ I grouped Google's 10 requester types into five groups: Courts (court orders dir
 
 Cleaning and analysis were performed in SQL Server views, and the dashboard was built in Power BI with DAX measures, each verified against the SQL results. The dashboard includes a toggle to include or exclude Russia and South Korea, so readers can see how two countries shape the totals. [Explore the dashboard](https://app.powerbi.com/view?r=eyJrIjoiOTRhMzUxNWEtZjgwYi00MDhlLThkZTktMmQxNmYwNmU2NWJmIiwidCI6IjBhYjVjYTkyLThiNzEtNDJkMS1iNWQwLTYxY2JlZGY0ODE3MiJ9). The README included with Google's download did not match the file contents, so the files themselves were checked directly.
 
-
+I used Claude Opus 5.5 (Anthropic) to explain approaches, troubleshoot SQL and DAX, and copyedit drafts. I verified all figures against the SQL results. See the "AI assistance" section of the README for details. 
 
 Google shares many government notices with the Lumen database at Harvard. A sample check of South Korean and Australian cases against Lumen would be a useful next step, though only a spot-check, not a full validation.
 
