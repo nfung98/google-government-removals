@@ -69,7 +69,11 @@ The U.S. is compared with the 11 other G20 members rated Free in Freedom House's
 - [Freedom House: Freedom in the World 2026](https://freedomhouse.org/countries/freedom-world/scores) (peer selection)
 - [World Bank: Internet users](https://data.worldbank.org/indicator/IT.NET.USER.ZS) and [population](https://data.worldbank.org/indicator/SP.POP.TOTL), 2024 (per-capita figures)
 
-Google's data is not redistributed in this repo; download it from the source above. The SQL scripts, report, and write-up are my own work.
+Google's data is not redistributed in this repo; download it from the source above. 
+
+## AI assistance
+
+I used Claude Opus 5.5 (Anthropic) in December 2026 as a tutor, reviewer, and copyeditor throughout this project. I wrote the first draft of every SQL query and DAX measure myself. When code failed or did not behave as expected, I used Claude to explain approaches, provide examples, and troubleshoot errors, and I incorporated some of its suggested fixes. Claude also suggested dashboard layouts and gave feedback on the README and dashboard annotations. I chose the questions and the peer group, verified every figure against the SQL results and Google's definitions, reviewed every draft of the code and write-up, and made the final decisions on findings and wording. I take full responsibility for the final content. 
 
 ## About
 
